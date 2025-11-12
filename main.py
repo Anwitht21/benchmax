@@ -12,17 +12,18 @@ dotenv.load_dotenv()
 OPENROUTER_API_KEY = dotenv.get_key(".env", "OPENROUTER_API_KEY")
 BASE_URL = "https://openrouter.ai/api/v1/chat/completions"
 
-main_model = "openai/gpt-oss-120b"
+main_model = "deepseek/deepseek-v3.2-exp"
 
+# samples 5 times and votes for final answer
 K = 5
 TEMP = 0.6
 TOP_P = 0.95
 MAX_TOKENS = 16384
-CONCURRENCY = 30
+CONCURRENCY = 150
 TIMEOUT_SEC = 60
 RETRIES = 3
 
-output = "runs/initial_gpqa-diamond.csv"
+output = "runs/main_gpqa-diamond.csv"
 
 LETTER_RE = re.compile(r"(?:FINAL:|The correct answer is\s*\(?)([A-Da-d])\b")
 

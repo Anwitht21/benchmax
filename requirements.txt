@@ -1,0 +1,8 @@
+httpx
+python-dotenv
+datasets
+pandas
+huggingface-hub
+wikipedia
+tqdm
+

@@ -1,0 +1,783 @@
+id,gold,final,ok,vote_dist,entropy,strategy,error
+q0,D,D,1,{'D': 3},-0.0,"**Step 1 – List the given quantities**  
+Write down each planet’s mass (M) and radius (R) or its explicit density (ρ) as stated in the choices.
+
+**Step 2 – Compute density where it isn’t given**  
+Use ρ = M / V with V = (4/3)πR³; for Earth‑like composition assume the radius scales as R ∝ M¹ᐟ³ if den",
+q1,C,C,1,{'C': 3},-0.0,"**Step 1 – Convert the observed line energy to a wavelength (or frequency) using \(E = h\nu = hc/λ\).**  
+
+**Step 2 – Compare the resulting wavelength (or frequency) with the known spectral ranges of atomic vs. molecular transitions and warm vs. cold ISM (e.g., 21 cm H I line, CO rotational lines, e",
+q2,D,D,1,{'D': 3},-0.0,"**Step 1 – List what you know and what you need:**  
+Write down the temperature ratios \(T_1/T_2≈1.4\) and \(T_2/T_3≈2.3\); the mass ratios (they will cancel later); the common albedo \(A=0.3\); and the unknown orbital‑period ratio \(P_3/P_1\).
+
+**Step 2 – Relate temperature to orbital distance:**  ",
+q3,C,C,1,{'C': 3},-0.0,"**Step 1 – Find the energy gap between the two Ti levels**  
+Convert the transition wavelength (λ ≈ 1448 Å) to joules: ΔE = hc/λ (use h = 6.626×10⁻³⁴ J s, c = 3.00×10⁸ m s⁻¹, λ in metres).
+
+**Step 2 – Write the LTE Boltzmann expression for the level‑population ratio**  
+For LTE, N₂/N₁ = (g₂/g₁) exp(",
+q4,C,C,1,{'C': 3},-0.0,"1. Convert each observed wavelength shift (Δλ) to the planet’s orbital speed v using the Doppler formula v = c·Δλ/λ (with c ≈ 3 × 10⁵ km s⁻¹).  
+2. Relate the orbital speed to the semi‑major axis a for a circular orbit via v = √(GM★/a) ⇒ a = GM★/v² (use M★ = 1.5 M☉).  
+3. Write the equilibrium‑tempe",
+q5,A,A,1,{'A': 3},-0.0,"**Step 1 – Quantify the spot‑induced flux change**  
+Write the flux per unit area for a spotless surface (σ T⁴) and for a spotted surface (σ (T–ΔT)⁴). With a filling factor *f* = 0.20 on one hemisphere, the mean surface flux of that hemisphere is  
+
+\[
+F_{\rm spot}= (1-f)\,\sigma T^{4}+f\,\sigma (T-",
+q6,C,C,1,{'C': 3},-0.0,"**Step 1 – Gather the observable‑magnitude limits:** note that ESPRESSO can observe stars with apparent V ≤ 17 mag and HIRES with apparent V ≤ 16 mag.  
+
+**Step 2 – Compute each star’s apparent V magnitude:**  
+  • For stars given an absolute magnitude (M V) and distance d (pc), use the distance‑mod",
+q7,A,D,0,"{'D': 1, 'C': 1, 'A': 1}",1.0986,"**Step 1 – Convert the observed peak wavelength to a redshift:**  
+Use \(1+z = \lambda_{\text{obs}}/\lambda_{\text{emit}}\); assume the quasar’s intrinsic (rest‑frame) peak is at the typical optical/near‑IR value (≈ 400 nm for the Balmer/continuum bump) and solve for \(z\).
+
+**Step 2 – Relate redshi",
+q8,D,D,1,{'D': 3},-0.0,"1. Write the mass‑function relation for each binary: \(M_1+M_2 = \dfrac{P(K_1+K_2)^3}{2\pi G}\) (using the orbital period \(P\) and the observed RV semi‑amplitudes \(K_1, K_2\)).  
+
+2. Convert the periods from years to seconds (1 yr ≈ 3.156 × 10⁷ s) and the velocities from km s⁻¹ to m s⁻¹ (multiply ",
+q9,B,B,1,"{'B': 2, 'C': 1}",0.6365,"**Step 1 – List the solar neutrino sources and isolate the pp‑III contribution**  
+Identify the reactions that belong to the pp‑III chain ( ^8B → ^8Be* + e⁺ + ν_e ) and note that all other branches (pp‑I, pp‑II, pep, ^7Be, CNO, etc.) continue unchanged.
+
+**Step 2 – Obtain the ^8B neutrino spectrum a",
+q10,B,C,0,"{'C': 1, 'A': 1, 'D': 1}",1.0986,"1. **Gather ESPRESSO performance data** – locate the published limiting magnitude (V ≈ ? for S/N = 10 in 1 h on an 8 m VLT) from the instrument’s specifications.  
+
+2. **Convert absolute to apparent magnitudes** – for each listed star use the distance modulus \(m = M + 5\log_{10}(d/10\text{ pc})\) (",
+q11,D,D,1,{'D': 3},-0.0,"1. Write the parallax‑distance relation \(p = 1/r\) (with \(p\) in arcseconds and \(r\) in parsecs).  
+2. Express the given star count per parallax interval as \(dN \propto p^{-5}\,dp\).  
+3. Substitute \(p = 1/r\) and use \(dp = -r^{-2}\,dr\) (ignore the sign) to rewrite \(dN\) in terms of \(r\).  ",
+q12,B,B,1,{'B': 3},-0.0,"**Step 1 – Convert the known period to a semi‑major axis**  
+Use Kepler’s third law ( \(P^{2}= \frac{4\pi^{2}}{GM_{\star}}a^{3}\) ) with the star’s mass (≈ 1 M⊙ for a Sun‑like star) to find the orbital radius \(a_{1}\) of the first planet (P = 3 d).
+
+**Step 2 – Determine the maximum impact parameter",
+q13,A,A,1,{'A': 3},-0.0,"**Step 1 – Write the equilibrium expression.**  
+For the reaction Ca²⁺ + EDTA⁴⁻ ⇌ Ca‑EDTA, use the formation constant: K_f = [Ca‑EDTA]/([Ca²⁺][EDTA⁴⁻]).
+
+**Step 2 – Express concentrations in terms of the unknown free Ca²⁺.**  
+Let x = [Ca²⁺] (free). Because the solution is stoichiometric, the total ",
+q14,A,A,1,"{'A': 2, 'B': 1}",0.6365,"**Step 1 – List the two half‑reactions for O₂ in water**  
+Write the standard reduction potentials for O₂/H₂O in both acidic (O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O, E° = +1.23 V) and basic (O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻, E° = +0.40 V) media.
+
+**Step 2 – Compare thermodynamic oxidizing power**  
+Compare the E° values",
+q15,C,C,1,"{'C': 2, 'B': 1}",0.6365,"**Step 1 – Count the distinct proton types:** From the ¹H NMR note that you have 2 aromatic H, 2 vinyl H (one d, one dq), and 2 methyl groups → total = 2 + 2 + (3 + 3) = 10 H observed.  
+
+**Step 2 – Account for the missing hydrogens:** The molecular formula must contain the two additional hydrogens ",
+q16,B,B,1,{'B': 3},-0.0,"**Step 1:** Match each N‑H signal to a structural fragment – assign the down‑field doublet (δ ≈ 7.0 ppm, J ≈ 16 Hz) to an olefinic proton involved in a trans C=C, the quartet‑doublet (δ ≈ 5.5 ppm) to the adjacent vinylic proton, the singlet (δ ≈ 2.1 ppm, 3 H) to the acetate methyl, and the doublet (",
+q17,C,C,1,{'C': 3},-0.0,"**Step 1 – Convert everything to moles (watch the 2 OH⁻ per Ba(OH)₂).**  
+\(n_{\text{CH₃COOH}} =0.5 L×0.1 M=0.050 mol\)  
+\(n_{\text{HCl}} =0.4 L×0.2 M=0.080 mol\)  
+\(n_{\text{OH⁻ from Ba(OH)₂}} =0.3 L×0.3 M×2=0.180 mol\)
+
+**Step 2 – Let the strong acid and strong base neutralize each other.**  
+Su",
+q18,D,D,1,"{'D': 2, 'C': 1}",0.6365,"1. List all given reactions and assign each species (A, B, C, D, E, F, G, H) a plausible chemical identity based on stoichiometry and typical oxidation states.  
+2. Use the described properties (color of C, hazard of E, strong vs. weak acids, solvent H) to narrow each identity to a known compound an",
+q19,C,C,1,{'C': 3},-0.0,"1. **Determine the initial moles of acetic acid and the total volume after dilution** – multiply 0.05 M by 20.00 cm³ (convert to L) to get moles, then add the 20.00 cm³ of water to obtain the final solution volume (≈40.00 cm³).  
+
+2. **Calculate the moles of NaOH added at 25 % of the equivalence poi",
+q20,C,C,1,{'C': 3},-0.0,"1. List the structural requirements: a di‑substituted benzene (6‑membered aromatic) that contains a carbonyl (C=O) and an aromatic‑halogen (C‑X) and has a total of 8 carbon atoms.  
+2. Determine the possible substitution pattern and the remaining carbon count (e.g., carbonyl carbon + two substituent",
+q21,A,A,1,{'A': 3},-0.0,"1. **Count atoms in the molecule** – tally the total number of C and H atoms from the structural formula.  
+
+2. **Compute the total atomization energy of the elements** – multiply the number of C atoms by the given C‑atomization value (1000 kJ mol⁻¹) and the number of H atoms by the H‑atomization va",
+q22,D,D,1,"{'D': 2, 'A': 1}",0.6365,"**Step 1 – Decode the FTIR:** Assign the broad ~3000 cm⁻¹ band to an –OH stretch and the strong ~1700 cm⁻¹ band to a C=O stretch, confirming a carboxylic‑acid functional group.  
+
+**Step 2 – Count distinct proton environments in the ¹H NMR:** Identify how many different methyl, methylene and methine",
+q23,B,B,1,{'B': 3},-0.0,"**Step 1 – Determine the degree of unsaturation:**  
+Calculate the double‑bond equivalents (DBE) for each candidate formula (C₆H₁₂O, C₆H₁₀O, C₆H₁₂O₂, C₆H₁₀O₂) using DBE = C – H/2 + N/2 + 1 (ignore O).
+
+**Step 2 – Match IR absorptions to functional groups:**  
+Assign the broad ~3000 cm⁻¹ band to O–H ",
+q24,B,C,0,{'C': 3},-0.0,"1. **Count chemically‑unique protons for each candidate:** Draw the substitution pattern of every listed benzene, mark symmetry elements, and list how many distinct aromatic H’s and aliphatic H’s each structure would give.  
+
+2. **Match the observed integration ratios:** The spectrum shows two aroma",
+q25,D,D,1,{'D': 3},-0.0,"1. **Convert the masses to moles** – divide the mass of each salt by its molar mass to obtain mol KH₂PO₄ and mol Na₂HPO₄·2H₂O, then divide by the solution volume (0.200 L) to get their initial concentrations.  
+
+2. **Write the acid‑base equilibria** – for the phosphate system: H₃PO₄ ⇌ H⁺ + H₂PO₄⁻ (K",
+q26,A,A,1,{'A': 3},-0.0,"1. **Convert concentrations to moles of reactive species** – multiply each solution’s molarity by its volume (L) to get moles of HCl, H₂SO₄ (count both acidic protons, so moles H⁺ = 2 × moles H₂SO₄), and Ba(OH)₂ (moles OH⁻ = 2 × moles Ba(OH)₂).  
+
+2. **Identify the limiting reagent** – compare total",
+q27,A,A,1,{'A': 3},-0.0,"1. List all variables that changed in the scenario (pH, temperature, volume, pressure) and note the direction of each change.  
+2. Recall how each variable typically influences reaction rate: higher temperature → faster rate; higher pH (lower [H⁺]) → slower rate for acid‑catalyzed steps; larger volu",
+q28,C,D,0,{'D': 3},-0.0,"**Step 1.** List the five known fluorides of element Y (YFₙ, n = 1–5) and write their oxidation states; use the given clues (decomposition of A₁ at 293 K to A₂ with ωF = 31.96 % → identify A₂ as a specific Y‑fluoride) to pinpoint which fluoride each label (A₁–A₅) refers to.  
+
+**Step 2.** Match the ",
+q29,B,B,1,{'B': 3},-0.0,"**Step 1:** Compare the NMR data for the duplicated α‑proton – note that the two signals have the same chemical shift range, equal integrals (together 1 H) and no coupling‑pattern differences.  
+
+**Step 2:** Inspect the LC‑MS chromatogram – confirm that the two peaks are resolved only at elevated te",
+q30,B,A,0,"{'B': 1, 'A': 2}",0.6365,"**Step 1 – Moles of solid**  
+Convert the 0.1 g of Fe(OH)₃ to moles using its molar mass (≈ 106.9 g mol⁻¹).
+
+**Step 2 – Acid required for dissolution**  
+Write the neutralisation equation Fe(OH)₃ + 3 H⁺ → Fe³⁺ + 3 H₂O; multiply the moles of Fe(OH)₃ by 3 to obtain the moles of H⁺ that must be supplie",
+q31,A,B,0,"{'B': 1, 'D': 1, 'C': 1}",1.0986,"**Step 1 – List the technical requirements.**  
+Write down the two‑part goal: (i) a high‑density ethylene polymer from a “standard” catalyst, and (ii) regular side‑chains introduced by a second catalyst that works **only with ethylene**.
+
+**Step 2 – Match known catalyst families to each requirement.",
+q32,A,A,1,{'A': 3},-0.0,"1. Write the mass‑balance equation for cobalt: c(Co)_total = [Co²⁺] + β₁[Co²⁺][SCN⁻] + β₂[Co²⁺][SCN⁻]² + β₃[Co²⁺][SCN⁻]³ + β₄[Co²⁺][SCN⁻]⁴.  
+
+2. Approximate the free thiocyanate concentration by the initial 0.1 M (excess ligand) and solve the mass‑balance for the free cobalt concentration [Co²⁺].  ",
+q33,B,B,1,{'B': 3},-0.0,"**Step 1 – List the core assumptions of the Mott‑Gurney SCLC model:** trap‑free material, single‑type carrier transport, injection from an Ohmic (zero‑barrier) contact, and drift‑dominated current (diffusion negligible).  
+
+**Step 2 – Parse each answer choice and match its conditions against the lis",
+q34,C,C,1,{'C': 3},-0.0,"**Step 1:** Write down the four Maxwell equations in their usual (no‑monopole) form and label each by the operation involved (∇·E, ∇·B, ∇×E, ∇×B).  
+
+**Step 2:** Mark which of those equations contain the magnetic field **B** and note the physical quantity each relates to (charge density, current den",
+q35,C,C,1,{'C': 3},-0.0,"**Step 1 – Set up the image system**  
+Place the image charge \(q'=-\dfrac{R}{d}\,q\) at the point on the line joining the sphere’s centre to the real charge, a distance \(r'=\dfrac{R^{2}}{d}\) from the centre (method of images for a grounded sphere).
+
+**Step 2 – Write the interaction energy**  
+Wri",
+q36,A,A,1,{'A': 3},-0.0,"**Strategy for selecting the correct potentials**
+
+1. **Determine the retarded‑time condition** – solve \(t_{\!r}\) from \(|\mathbf{r}-\mathbf{s}(t_{\!r})| = c\,(t-t_{\!r})\) and define \(\mathbf{d}= \mathbf{r}-\mathbf{s}(t_{\!r})\).  
+
+2. **Write the Liénard‑Wiechert formulas** – for a point charge",
+q37,C,C,1,{'C': 3},-0.0,"**Strategy**
+
+1. **Write the field in vector form** – \( \mathbf f(\mathbf r)=\dfrac{1}{r^{2}}\hat r\) and note that it is defined for \(r>0\).
+
+2. **Compute the divergence** – use the spherical‑coordinate formula  
+   \(\displaystyle \nabla\!\cdot\!\mathbf f=\frac{1}{r^{2}}\frac{\partial}{\partial ",
+q38,B,D,0,{'D': 3},-0.0,"**Step 1:** Write the angular dependence of the radiated power for an oscillating spheroidal charge (the far‑field pattern is the same as for an electric dipole):  
+\(f(\theta)\propto\sin^{2}\theta\) (or the appropriate Legendre‑type function for a spheroid).
+
+**Step 2:** Locate the angle where \(f(",
+q39,B,B,1,{'B': 3},-0.0,"**Step 1 – Identify the effective source seen from outside the conductor.**  
+Because the outer surface of a conductor is an equipotential, any charge inside a cavity appears to the exterior as a single point charge equal to the total charge inside the cavity placed at the centre of the conductor.
+
+",
+q40,A,C,0,"{'C': 1, 'A': 1, 'B': 1}",1.0986,"**Step 1 – Tabulate the phenotypes.** Write the resistance percentages for each single mutant (g1 = 75 %, g2 = 0 %, g3 = 50 %) and each double mutant (g1g2 = 0 %, g1g3 = 10 %, g2g3 = 0 %) in a simple table.  
+
+**Step 2 – Identify epistatic relationships.** Compare each double‑mutant phenotype to its",
+q41,D,D,1,{'D': 3},-0.0,"1. Align each mutant sequence with the wild‑type to pinpoint the exact nucleotide change(s) in the first exon.  
+2. Translate the wild‑type and each mutant’s altered region into codons and determine whether the change creates a synonymous codon, a missense codon, a premature stop (nonsense) codon, o",
+q42,A,C,0,{'C': 3},-0.0,"1. Identify the functional consequence of a dominant‑negative mutation in a dimer‑forming protein (it interferes with the normal subunit’s activity).  
+2. Determine which molecular outcome best reflects that interference (e.g., the mutant subunit binds the wild‑type partner, preventing its normal fu",
+q43,B,A,0,{'A': 3},-0.0,"1. List each potential source (1‑4) and note whether it is a format‑compatibility issue, a naming convention problem, a reference‑assembly mismatch, or an ID‑mapping error.  
+2. Recall which of these pitfalls are repeatedly cited as “hard‑to‑detect” errors in genomics pipelines (e.g., chromosome‑pre",
+q44,B,B,1,{'B': 3},-0.0,"**Step 1 – Write the threshold condition.**  
+For pair production on a background photon the invariant \(s\) must satisfy  
+\[
+s = 2E_{\gamma}\,\varepsilon\,(1-\cos\theta) \ge 4m_{e}^{2}c^{4},
+\]  
+and the most restrictive case is a head‑on collision \((\theta = \pi,\;1-\cos\theta = 2)\).
+
+**Step 2 ",
+q45,B,B,1,{'B': 3},-0.0,"**Step 1:** Write the conservation equations for a two‑body decay at rest: total energy = \(m_{\pi}c^{2}=E_{\mu}+E_{\nu}\) and total momentum = 0, so the magnitudes of the momenta are equal (\(p_{\mu}=p_{\nu}=p\)).  
+
+**Step 2:** Use the relativistic energy–momentum relation for each product. For th",
+q46,B,B,1,"{'B': 1, 'A': 1, 'D': 1}",1.0986,"**Step 1 – Gather the needed constants**  
+Look up the atomic mass of ⁶Li (≈ 6.015 u) and convert it to energy units using 1 u = 931.494 MeV ≈ 0.931494 GeV.
+
+**Step 2 – Compute the Lorentz factor for the required speed**  
+Use β = v/c = 0.96 in \(\gamma = 1/\sqrt{1-\beta^{2}}\); evaluate γ to the re",
+q47,D,D,1,{'D': 3},-0.0,"**Step‑by‑step strategy**
+
+1. **Identify the loop‑factor:** In perturbative QFT each loop contributes a factor of \(1/(4\pi)^2\).  
+2. **Count the powers of \((4\pi)^{-1}\) in the expression:** The note contains \((4\pi)^{-6}\).  
+3. **Convert to loop factors:** Write \((4\pi)^{-6}=[(4\pi)^{-2}]^{3}",
+q48,C,C,1,{'C': 3},-0.0,"1. List each option and note whether it is a classical theory or a quantum field theory.  
+2. Recall which of those frameworks exhibit ultraviolet (high‑energy) divergences that require regularization/renormalization.  
+3. Identify any theory known to be UV‑finite (e.g., one that replaces point part",
+q49,A,A,1,{'A': 3},-0.0,"**Step 1:** List the symmetries that are *fundamental* to any local relativistic quantum field theory (Lorentz invariance, translation invariance → Poincaré, and the CPT theorem).  
+
+**Step 2:** Check which of the given symmetries are *optional* in the SM / SMEFT (e.g., CP can be violated, so it is ",
+q50,B,B,1,{'B': 3},-0.0,"**Step 1 – Compute the Lorentz factor**  
+Calculate the relativistic γ of X⁰ from its total energy E = 27 GeV and rest mass m = 3.41 GeV: γ = E/m (use the same units, GeV).  
+
+**Step 2 – Find the mean decay length λ**  
+The proper lifetime τ₀ = 8 × 10⁻¹⁶ s gives the proper decay length c τ₀. Multipl",
+q51,C,C,1,{'C': 3},-0.0,"**Step 1 – List all fermions that couple to \(X\)**  
+Write down the SM (or given) fermion spectrum \(\{u,d,s,c,b,t,e,\mu,\tau,\nu\}\) and note that the interaction is Yukawa‑type, so every Dirac fermion appears in the decay channels \(X\to f\bar f\).
+
+**Step 2 – Gather the physical masses**  
+Colle",
+q52,A,A,1,"{'B': 1, 'A': 2}",0.6365,"**Step 1 – Relate kinetic energy to orbital frequency.**  
+Write the relativistic expression for the proton’s speed \(v(T)\) and magnetic rigidity \(B\rho = p/q\); then use \(f(T)=\frac{v}{2\pi R}\) (or \(f = \frac{qB}{2\pi\gamma m}\) for a fixed‑field cyclotron) to obtain the instantaneous revoluti",
+q53,B,B,1,{'B': 3},-0.0,"**Step 1 – Find the proper lifetime**  
+Compute \(\tau = \hbar/\Gamma_X\). Use \(\hbar c = 197.327\;\text{MeV·fm}\) to keep units consistent (convert \(\Gamma_X=320\;\text{MeV}\) to MeV).
+
+**Step 2 – Determine the Lorentz boost**  
+Calculate the Lorentz factor \(\gamma = E_X/m_X\) (both in GeV). For",
+q54,D,D,1,{'D': 3},-0.0,"**Step 1 – Write the energy balance.**  
+Assume the antiproton’s kinetic energy is negligible, so the initial total energy is \(2m_{p}c^{2}\) (proton + antiproton).
+
+**Step 2 – Subtract the rest‑mass energy of the final particles.**  
+Compute the total kinetic energy available:  
+\(K_{\text{total}} ",
+q55,B,B,1,{'B': 3},-0.0,"**Strategy to pick the correct formula**
+
+1. **Write the one‑loop Coleman–Weinberg correction**  
+   \[
+   V^{(1)}=\frac{1}{64\pi^{2}}\sum_{i}(-1)^{2s_i}(2s_i+1)M_i^{4}(\phi)\Bigl[\ln\frac{M_i^{2}(\phi)}{\mu^{2}}-\frac{3}{2}\Bigr],
+   \]  
+   where the sum runs over all fields that couple to the sca",
+q56,A,A,1,{'A': 3},-0.0,"**Strategy to determine the dimension of \(\kappa\) and the renormalizability**
+
+1. **Assign canonical mass dimensions** – Write down the known dimensions in four‑dimensional spacetime: \([\psi]=\tfrac{3}{2}\), \([A_\mu]=1\), \([F_{\mu\nu}]=2\), and \([\sigma_{\mu\nu}]\) is dimensionless (it is just",
+q57,D,D,1,{'D': 3},-0.0,"**Step 1:** List each particle and note the type of symmetry it is usually linked to (e.g., internal, spatial, gauge).  
+
+**Step 2:** Determine whether the symmetry is *spontaneously* broken (the ground state does not respect the symmetry) and whether the particle appears as the corresponding Goldst",
+q58,C,C,1,"{'C': 2, 'B': 1}",0.6365,"**Step 1.** Write the general decomposition formulas for salts A and B (e.g., M₁X₁ → gas + solid residue) and denote the unknown molar masses of the gases they release.
+
+**Step 2.** Use the mass gains of tubes 1 (Mg(ClO₄)₂) and 3 (Cu) to calculate, via stoichiometry, how many moles of each gas were ",
+q59,C,C,1,"{'A': 1, 'C': 2}",0.6365,"1. Read each option carefully and list the specific molecular‑biological claim it makes (e.g., frameshifting mechanism, protein complex composition, apoptotic pathway).  
+2. For each claim, recall the established facts from SARS‑CoV‑2 literature (e.g., known pseudoknot conformations, nsp10‑nsp14 int",
+q60,B,B,1,{'B': 3},-0.0,"**Step‑by‑step strategy**
+
+1. **Identify the experimental variable:** note that the only change between the two conditions is the addition of DSG (a protein‑protein cross‑linker) to the standard PFA fixation.  
+2. **Recall what DSG does:** DSG stabilises protein‑protein interactions and creates long",
+q61,C,C,1,{'C': 3},-0.0,"**Step 1:** Extract the key biological “characters” from the dialogue (e.g., ribonucleoprotein particle, nascent chain, “sugar”, “rough”, “good‑bye”).  
+
+**Step 2:** Match each clue to a cellular compartment or process (e.g., ribonucleoprotein = ribosome or spliceosome, “rough” = rough ER, “sugar” =",
+q62,B,B,1,{'B': 3},-0.0,"1. List the biological read‑out of each assay (e.g., luciferase luminescence, glucose uptake, membrane potential dye, mitochondrial‑targeted fluorescence).  
+2. Match each read‑out to a mitochondrial function (ATP production, oxidative phosphorylation, membrane potential, morphology) and note any th",
+q63,B,B,1,{'B': 3},-0.0,"**Step 1 – Identify the reading frame:** Locate the ATG start codon at the 5′ end and set the translation frame (ATG TAC CCA …).
+
+**Step 2 – Translate the sequence in‑silico:** Use a codon table (or an online translator) to convert the nucleotide string to its amino‑acid sequence, stopping only at t",
+q64,D,A,0,"{'A': 2, 'B': 1}",0.6365,"**Step 1 – List the two fluorescence channels you will see:** red = mRaspberry‑tagged iPSC (lineage‑specific promoter); green = FITC‑TUNEL (marks DNA breaks/apoptosis).  
+
+**Step 2 – Recall where each signal should appear:** TUNEL signal is nuclear (green) only in cells undergoing apoptosis; the mRa",
+q65,A,A,1,"{'A': 1, 'B': 1, 'C': 1}",1.0986,"1. Assign a numeric value to each nucleotide (e.g., A = 1, C = 2, G = 3, T = 4) and write the DNA string as a sequence of those numbers.  
+2. Choose a positional weighting scheme (such as powers of 10 or a base‑5 system) and multiply each nucleotide’s value by its weight according to its position in",
+q66,C,C,1,{'C': 3},-0.0,"**Step 1:** Identify the cell type and stage – proliferating B cells from Peyer‑patch germinal centers.  
+
+**Step 2:** Recall which immunoglobulin‑gene processes act on *variable* regions after activation (VDJ recombination occurs in the bone‑marrow precursor, class‑switch changes the constant regio",
+q67,B,C,0,{'C': 3},-0.0,"1. Calculate the average Ct for each dilution and determine the ΔCt between successive ten‑fold dilutions.  
+2. Using the ideal qPCR relationship (ΔCt ≈ log₂ 10 ≈ 3.32 cycles for 100 % efficiency), compare the observed ΔCt values to the expected 3.3‑cycle shift.  
+3. Identify any systematic deviatio",
+q68,D,D,1,{'D': 3},-0.0,"1. Identify the clinical difference: compare why Klinefelter’s (extra X) has milder effects than Down’s (extra chromosome 21).  
+2. Recall which cellular process can silence an extra chromosome – focus on X‑chromosome inactivation (dosage compensation) versus lack of a similar mechanism for autosome",
+q69,C,C,1,{'C': 3},-0.0,"1. List the genetic elements that must be functional for eGFP fluorescence (Cre‑mediated recombination, IRES‑driven translation, correct reading frame, and proper subcellular trafficking).  
+2. Examine each answer choice for which element it directly disrupts; eliminate options that affect ligand ex",
+q70,B,C,0,{'C': 3},-0.0,"**Step‑by‑step strategy**
+
+1. **List the molecular variants** – enumerate every chiral stereoisomer and tautomer that Xantheraquin can adopt.  
+2. **Rank the variants** – use physicochemical criteria (pKa, logP, H‑bond donors/acceptors, conformational strain) to estimate which forms are most likely ",
+q71,B,B,1,"{'D': 1, 'B': 2}",0.6365,"**Strategy to pick the correct plasmid for human p53**
+
+1. **Translate each plasmid DNA in all six reading frames** (use a simple script or online tool to obtain the six possible protein strings).  
+2. **Search each translation for the exact N‑terminal peptide “MEEPQSDPSVEP…”.** The correct ORF must",
+q72,B,B,1,{'B': 3},-0.0,"**Step‑by‑step solving strategy**
+
+1. **Determine the cellular state during shmoo formation** – note that mating‐induced shmooing arrests cells in G₁ and activates transcription of mating‑specific genes.  
+2. **List the chromatin‑associated complexes that are abundant on transcriptionally active reg",
+q73,A,A,1,{'A': 3},-0.0,"1. List the essential features of a molecular diagnostic kit for a retrovirus (requires detection of viral nucleic acid, not host antibodies).  
+2. Match each option to those features: check whether it involves nucleic‑acid identification (cDNA or DNA) versus antibody detection, and whether the desc",
+q74,A,A,1,{'A': 3},-0.0,"**Step 1 – Translate the polygon to its limiting shape**  
+Recognize that as \(N\to\infty\) a regular \(N\)-gon with equal apothems \(a\) becomes a circular aperture whose radius equals the apothem \(a\) (the inscribed‑circle radius).
+
+**Step 2 – Write the diffraction condition for the first minima*",
+q75,A,A,1,"{'C': 1, 'A': 2}",0.6365,"**Step 1 – Sketch the starting material.** Draw trans‑cinnamaldehyde (Ph‑CH=CH‑CHO) and label each carbon so you can track them through the sequence.  
+
+**Step 2 – Apply each reagent to the sketch.**  
+  a) Add MeMgBr to the aldehyde carbon (Grignard addition) → secondary alcohol with a new CH₃ atta",
+q76,A,A,1,{'A': 3},-0.0,"**Step 1:** Obtain or sketch the 3‑D structure of each candidate molecule (tri‑isopropyl‑borate, quinuclidine, the two poly‑furan‑hexaones).  
+
+**Step 2:** For each structure, locate any three‑fold rotational axis (C₃) – rotate the molecule 120° about a line and see if it superposes onto itself.  
+
+",
+q77,A,A,1,"{'D': 1, 'A': 2}",0.6365,"1. Sketch the starting (R)-(+)-limonene structure and mark the stereocenters; then draw the Pd/C/H₂ hydrogenation, noting which double bond is reduced and how the configuration at the remaining stereocenters is retained.  
+2. Apply the m‑CPBA oxidation to the newly formed alkene (if any) or to the a",
+q78,C,B,0,{'B': 3},-0.0,"**Step 1 – List every stereogenic element** – For each structure, write down all carbon atoms (or other centers) that are attached to four different substituents; also note any double‑bond geometries (E/Z) that can give rise to chirality.
+
+**Step 2 – Test each stereogenic element for symmetry** – Dr",
+q79,D,D,1,"{'D': 2, 'A': 1}",0.6365,"**Strategy for determining the correct Michael‑addition products**
+
+1. **Sketch both reactants** – draw the enolate‑forming carbonyl (the “donor”) and the α,β‑unsaturated carbonyl (the “acceptor”) for each reaction, labeling the nucleophilic α‑carbon and the β‑carbon of the C=C bond.  
+
+2. **Predict",
+q80,B,B,1,{'B': 3},-0.0,"**Step 1 – Test each candidate for tautomerism:**  
+Look for a carbonyl group that is α‑to a hydrogen (‑CH₂‑C=O) or a conjugated dicarbonyl system that can undergo keto–enol shift; if none exists, the compound does **not** show tautomerism.
+
+**Step 2 – Identify the compound that lacks such a tautome",
+q81,C,D,0,"{'D': 1, 'C': 1, 'A': 1}",1.0986,"**Step 1:** Sketch the substrate, locate the alkene and the aryl‑ether bond, and list the typical HBr reactions it can undergo (electrophilic addition to the C=C, possible ether cleavage, and benzylic substitution).  
+
+**Step 2:** Write the two most plausible product structures for each mechanistic ",
+q82,C,C,1,"{'C': 2, 'A': 1}",0.6365,"**Step 1.** From the given mass percent of hydrogen (14.28 %), set up the equation  
+\[
+\frac{1.008\,y}{12.01\,x+1.008\,y}=0.1428
+\]  
+and solve for the integer values of \(x\) and \(y\) to obtain the molecular formula of \(Z\).
+
+**Step 2.** Recognise that hydrogenation of any component of mixtures ",
+q83,B,B,1,"{'C': 1, 'B': 2}",0.6365,"1. **Sketch the given products** – draw the structures of 2,8‑dimethylspiro[4.5]decan‑6‑one and 4‑methyl‑1‑phenylpent‑3‑en‑1‑ol to see the functional groups and carbon skeletons present.  
+
+2. **Back‑track each transformation** – ask which classic named reaction converts a precursor alcohol to a ket",
+q84,A,A,1,"{'B': 1, 'A': 2}",0.6365,"**Step 1 – Analyse the transformation**  
+Write the structural formula of cyclohexene and the target bicyclic product (8,8‑diiodobicyclo[4.2.0]octan‑7‑one); identify which bonds must be formed/broken and note that the “diiodo‑…‑one” fragment must come from the unknown reagent A.
+
+**Step 2 – Generate",
+q85,D,D,1,{'D': 3},-0.0,"1. **Draw the starting cyclohexenone and mark the α‑carbon (C‑2) and β‑carbon (C‑3); then add the TBDMS protecting group to the enolic oxygen to obtain product 1.**  
+2. **Identify the organocuprate addition: Ph₂CuLi performs a 1,4‑conjugate addition to the β‑position of product 1, then the benzyl b",
+q86,D,D,1,"{'C': 1, 'D': 2}",0.6365,"**Step 1 – Convert the photon energy to joules**  
+Multiply 2.3393 eV by the conversion factor 1 eV = 1.602 × 10⁻¹⁹ J.
+
+**Step 2 – Calculate the wavelength of the photon**  
+Use λ = hc⁄E with h = 6.626 × 10⁻³⁴ J·s and c = 3.00 × 10⁸ m s⁻¹; plug in the joule value from Step 1.
+
+**Step 3 – Translate t",
+q87,C,A,0,{'A': 3},-0.0,"**Step 1 – Identify each reaction and draw the structures**  
+Write the electrophilic aromatic substitution of toluene with HNO₃/H₂SO₄ (nitration) to get nitrotoluene, then determine the regio‑isomer (para‑product is favored).  
+
+**Step 2 – Follow the subsequent transformations**  
+Convert the nitro",
+q88,C,B,0,"{'B': 1, 'C': 1, 'A': 1}",1.0986,"**Step 1 – Sketch the reacting partners and label the termini**  
+Draw 2,5‑dimethylthiophene as the diene (C‑1 ↔ C‑4) and furan‑2,5‑dione (maleic anhydride) as the dienophile; mark the carbonyl oxygens and the bridge‑forming bonds that will become the new σ‑bonds.
+
+**Step 2 – Generate the two possib",
+q89,B,B,1,{'B': 3},-0.0,"1. **Sketch each diol’s carbon skeleton and label the vicinal‑diol carbons** – draw the two adjacent carbon atoms bearing OH groups and note all substituents on each carbon.  
+
+2. **Identify the more stable carbocation that will form after protonation and loss of water** – the carbon bearing the mor",
+q90,C,C,1,"{'C': 2, 'B': 1}",0.6365,"**Step 1 – Sketch every intermediate:** Starting from propionaldehyde, draw the structure of A (the ethylene‑glycol protected aldehyde), then modify it sequentially for B (lithiation), C (alkylation), D (oxymercuration‑reduction), and finally E (phosphonium ylide alkylation). Keep track of any newly",
+q91,C,C,1,{'C': 3},-0.0,"**Step 1 – Identify the reactive site of the enamine.**  
+Locate the α‑carbon (the carbon bearing the C=C bond to nitrogen) that can be deprotonated by a strong, non‑nucleophilic base such as LDA.
+
+**Step 2 – Map the sequence of reagents onto mechanistic steps.**  
+Match each reagent in the list to ",
+q92,B,B,1,{'B': 3},-0.0,"**Step‑by‑step strategy**
+
+1. Identify the phrase “my compounds are on top of each other” as a clue about difficulty separating the products.  
+2. List the common separation problems in organic synthesis (chromatography, distillation, recrystallisation) and the property that causes overlap in each t",
+q93,B,B,1,"{'B': 2, 'A': 1}",0.6365,"**Step 1 – Choose the parent ring and number it:**  
+Select benzoic acid as the parent (highest‑priority group) and number the ring so the –CO₂H carbon gets position 1; then assign the remaining substituent numbers to give the lowest possible set of locants.
+
+**Step 2 – Identify and rank substituent",
+q94,A,C,0,"{'C': 2, 'D': 1}",0.6365,"**Step 1 – Sketch the substrate and the catalytic transformation**  
+Draw racemic 3‑methyl‑pent‑1‑ene, label the double bond and the chiral centre at C‑3, and write the generic Grubbs‑catalysed olefin metathesis reaction (self‑metathesis vs. cross‑metathesis with ethylene, which you will later disca",
+q95,A,A,1,{'A': 3},-0.0,"**Step 1 – Count the functional‑group clues from the spectra**  
+Match the IR bands: 3420 cm⁻¹ (broad N–H), 3325 cm⁻¹ (sharp N–H or O–H), 1720 cm⁻¹ (C=O of an ester or amide).  
+
+**Step 2 – Assign the proton pattern from the ¹H NMR**  
+Identify the triplet (3 H, 1.20 ppm) as a CH₃ of an ethoxy group",
+q96,B,B,1,"{'B': 2, 'D': 1}",0.6365,"**Step 1 – Reconstruct each intermediate.**  
+Write the structure of cyclohexanone, then apply the described reagents in order (Br₂, NaOH, SOCl₂/pyridine, LiAlH(O‑t‑Bu)₃) to draw products 1, 2, 3 and finally product 4; keep stereochemistry and regiochemistry in mind.
+
+**Step 2 – Identify the functio",
+q97,A,C,0,{'C': 3},-0.0,"1. Write the full structural formulas of each starting material and label the atoms that will migrate in a [3,3]‑sigmatropic (Claisen) or [1,5]‑sigmatropic (Cope) shift.  
+2. Apply the Woodward‑Hoffmann rules (suprafacial‑suprafacial for thermal conditions) to draw the cyclic transition state and tr",
+q98,B,B,1,"{'B': 2, 'C': 1}",0.6365,"1. Sketch the target cyclohex‑1‑ene and label the positions of the isopropyl and the two methyl groups.  
+2. Identify the two carbon–carbon bonds that must be formed in the ring‑closing metathesis; these will become the ends of a diene precursor.  
+3. Convert the cyclohexene skeleton into an open‑ch",
+q99,A,A,1,{'A': 3},-0.0,"**Step 1 – Map each reaction:** Write the structural change for every reagent set (nitration, bromination, catalytic hydrogenation, diazotization, and coupling) and note the position of the new group on the aromatic ring.
+
+**Step 2 – Track substituent effects:** For each intermediate, determine how ",
+q100,A,A,1,{'A': 3},-0.0,"**How to decide which reagent list (A‑D) can convert ethynyl‑cyclohexane into 1‑(cyclohexyl‑hydroxy‑methyl)‑cyclohexanecarbaldehyde**
+
+1. **Draw the target and work backward.**  
+   – Identify the key bonds that must be formed (C–C between two cyclohexyl fragments) and the functional‑group changes r",
+q101,D,D,1,{'D': 3},-0.0,"**Step 1 – Write the skeletal structures**  
+Draw the exact structures of 1‑vinylspiro[3.5]non‑5‑en‑1‑ol and (E)‑pent‑2‑en‑1‑ol, then add the reagents (THF, KH, H⁺) and (LDA, acetyl bromide) to see where new bonds or functional groups can be introduced.  
+
+**Step 2 – Predict the dominant reaction ty",
+q102,B,B,1,"{'B': 1, 'D': 1, 'C': 1}",1.0986,"**Step 1 – Sketch the starting material and each reagent’s transformation.**  
+Draw 7‑(tert‑butoxy)bicyclo[2.2.1]hepta‑2,5‑diene, then add two equivalents of 5,6‑bis(dibromomethyl)cyclohexa‑1,3‑diene with NaI (Finkel‑Planck alkylation) to see what carbon–carbon bonds are formed and where the tert‑bu",
+q103,D,A,0,"{'A': 2, 'B': 1}",0.6365,"1. **Sketch the starting diene and locate the allylic leaving group** – draw the full structure of the ether substrate, mark the C–O bond that will be cleaved by BuLi, and identify the resulting allylic carbanion.  
+
+2. **Predict the stereochemistry after protonation** – determine whether the proton",
+q104,A,A,1,{'A': 3},-0.0,"1. **Calculate the molecular formula of the product** – add the atoms contributed by the DBU adduct (C₆H₁₂N₂) to X (C₁₁H₁₂O) and compare the resulting formula with the number of distinct carbon signals (9) and proton integrations (total 12 H) to infer how many atoms of X remain in the product.  
+
+2.",
+q105,B,B,1,{'B': 3},-0.0,"1. **Retrosynthesize the target** – sketch the target molecule, break it into simpler precursors by undoing each bond formation (e.g., cyclopentylidene rings, carbonyl, double bonds) to see which functional‑group interconversions are required.  
+
+2. **Match each required transformation to reagent ty",
+q106,C,A,0,"{'B': 1, 'A': 2}",0.6365,"**Strategy to determine the major isomer of product 3**
+
+1. **Map the sequence of pericyclic steps** – draw cyclooctatetraene + maleic anhydride (Diels‑Alder) to get the bicyclic anhydride, then convert the anhydride to the dimethyl diester (acid‑catalysed methanolysis) and finally perform the secon",
+q107,A,C,0,"{'D': 1, 'C': 2}",0.6365,"1. Write the stereochemical outcome expected from each reducing agent: LiBH₄ reduces a carbonyl to give the **anti‑** (R) alcohol, whereas BH₃ adds **syn‑** (S) to the same carbonyl.  
+
+2. Draw the substrate (3‑ethyl‑5‑isobutoxy‑5‑oxopentanoic acid) showing the stereocenter at C‑3 and the planar car",
+q108,B,B,1,"{'B': 1, 'A': 1, 'D': 1}",1.0986,"**Step 1 – Work out the structure of product 1**  
+Use the starting material (1,3‑dibromoadamantane) and the reaction conditions (excess KOH, 240 °C) together with the ¹H NMR data (2 H at 4.79 ppm, 10 H at 2.3–2.2 ppm, 2 H at 1.94 ppm) and the IR band at 1720 cm⁻¹ to decide whether an elimination, a",
+q109,A,A,1,"{'A': 2, 'C': 1}",0.6365,"**Step 1 – Map the starting molecule.**  
+Draw the structure of 3,4‑dimethylhexanedial, label the carbon chain (C1–C6) and the two terminal aldehyde groups; note the two methyl substituents on C3 and C4.
+
+**Step 2 – Predict each reagent’s transformation.**  
+For each reagent set, write the expected ",
+q110,D,D,1,"{'D': 2, 'A': 1}",0.6365,"**Step 1 – Map the first transformation.**  
+Draw the enolate of cyclohexanone (generated by LDA) and perform a Zimmerman‑Traxler‑controlled addition to benzaldehyde; after acidic work‑up you will have a β‑hydroxy‑ketone (a cyclohexan‑1‑one bearing a benzylic –CH(OH)Ph substituent at the α‑position)",
+q111,D,A,0,"{'A': 1, 'C': 1, 'B': 1}",1.0986,"**Step 1:** Write the target’s skeletal structure (a bicyclic octahydronaphthalene bearing a methyl ester at C‑1 and a propyl substituent at C‑2) and label each carbon to see how many carbons belong to the ring system versus the side chains.  
+
+**Step 2:** Count the total number of carbon atoms in t",
+q112,C,D,0,"{'D': 2, 'C': 1}",0.6365,"1. Draw the structure of 3,3,6‑trimethylhepta‑1,5‑dien‑4‑one and mark the conjugated diene and carbonyl to visualize the two possible sites of epoxidation by m‑CPBA.  
+2. Determine which of the two epoxides can undergo a Gilman‑type conjugate addition with the organocuprate (Me₂CuLi) formed from MeL",
+q113,D,B,0,{'B': 3},-0.0,"**Strategy to determine the correct starting material (A):**
+
+1. **Draw the product’s carbon skeleton** – sketch 1-(prop‑1‑en‑1‑yl)-2‑vinylcyclopentane, label the cyclopentane ring, the vinyl substituent at C‑2 and the prop‑1‑en‑1‑yl group at C‑1.  
+
+2. **Identify the bond‑forming step** – the methy",
+q114,C,C,1,{'C': 3},-0.0,"**Step 1 – Determine the structures of each intermediate**  
+Start with C₃H₆ (propene) and, using the reaction conditions given (bromination in CCl₄, alcoholic KOH, hot Fe, strong‑acid mixture, Fe/HCl, nitrous acid, NaOH), draw the product formed at each stage (B, C, D, E, F, G, H).
+
+**Step 2 – Rela",
+q115,D,D,1,{'D': 3},-0.0,"**Step 1 – Sketch the product and locate the new fragment.**  
+Draw 1-(cyclohexylidenemethyl)-3‑methylpyrrolidine and highlight the “cyclohexylidene‑CH₂‑” piece attached to the nitrogen.
+
+**Step 2 – Infer the bond‑forming transformation.**  
+Ask which reagent can supply a cyclohexyl‑CH= group that w",
+q116,A,B,0,"{'D': 1, 'B': 2}",0.6365,"1. **Map the target substitution pattern** – draw benzene with the acetyl group at C‑1, a bromine at the meta‑position (C‑3) and a nitro at the other meta‑position (C‑5); note which groups are ortho/para‑directing (acetyl) and meta‑directing (nitro, bromine).  
+
+2. **Rank the electrophilic aromatic ",
+q117,B,B,1,{'B': 3},-0.0,"1. **Identify the role of each reagent** – note that cyclohexanone and piperidine form an imine, while the added aldehyde (acrylaldehyde) can undergo a Mannich‑type condensation; the acid (A) must be strong enough to catalyze imine formation but not so nucleophilic as to react with the aldehyde.  
+
+",
+q118,A,D,0,"{'D': 2, 'A': 1}",0.6365,"**Step 1 – Map the reactive sites.** Draw the structures of the starting materials, locate the electrophilic carbonyl (or α‑carbon) and the nucleophilic carbon (enolate or carbanion) that will be generated under the given base.
+
+**Step 2 – Predict the mode of C‑C bond formation.** For the aldol/ Mic",
+q119,C,C,1,{'C': 3},-0.0,"1. Write the mechanism for the cyanohydrin formation from butan‑2‑one and NaCN, then note which reagent (acidic or nucleophilic) is required to convert the intermediate into the final nitrile‑alcohol product.  
+2. Examine the second transformation (hydrolysis of the nitrile to the carboxylic acid) a",
+q120,D,A,0,"{'A': 2, 'B': 1}",0.6365,"**Step 1 – Deduce the carbon skeleton of A:** Use the NMR data (triplet 6 H at 0.9 ppm, quartet 4 H at 1.3 ppm) to recognize an ethyl‑group pattern and count total hydrogens; infer that A is a symmetrical alkane with two equivalent ethyl substituents on a cyclohexane ring.  
+
+**Step 2 – Predict the ",
+q121,A,A,1,{'A': 3},-0.0,"**Step 1:** Write or sketch the structural formula for each listed compound and label all stereogenic (potentially chiral) carbon atoms and any double‑bond geometries.  
+
+**Step 2:** For each carbon bearing four different substituents, check whether the molecule possesses an internal plane of symmet",
+q122,B,B,1,"{'D': 1, 'B': 2}",0.6365,"**Step 1:** Sketch the structure of 4,4‑dimethylcyclopent‑1‑enol and locate the C=C double bond and the allylic alcohol group.  
+
+**Step 2:** Determine how Br₂ adds to an alkene: it forms a bromonium ion that is opened by nucleophilic attack from the most available nucleophile (here, the neighboring",
+q123,D,D,1,"{'D': 1, 'C': 1, 'A': 1}",1.0986,"1. Write the structure of the starting bromide and mark the carbon bearing Br; determine that the first step is a nucleophilic substitution by water → a primary alcohol.  
+2. Recognize that PDC oxidises a secondary alcohol to a ketone; draw the carbonyl at the former alcohol carbon.  
+3. Identify th",
+q124,B,B,1,{'B': 3},-0.0,"**Step 1 – Sketch the substrate and label stereocenters** – Draw (1R,3R,4R,6S)-1,3,4‑trimethyl‑7‑oxabicyclo[4.1.0]heptane, number the ring atoms, and mark the configuration at C‑1, C‑3, C‑4 and C‑6.  
+
+**Step 2 – Locate the less‑hindered epoxide carbon** – In the bicyclic epoxide, compare substituti",
+q125,A,B,0,{'B': 3},-0.0,"**How to solve the problem**
+
+1. **Identify the structure of each intermediate** – Starting from acetic acid, apply the known transformations in order (α‑bromination with Br₂/pyridine/Ac₂O, ethanol/H₂SO₄ esterification, SN2 substitution with NaCN, then double alkylation with NaH/1,5‑dibromopentane).",
+q126,A,A,1,{'A': 3},-0.0,"**Step 1 – List the possible products of each reaction.**  
+Write the structures that result from (i) LAH reduction of the carbonyl in (S)-5‑methoxyhexan‑3‑one and (ii) NaBH₄ reduction of pentane‑2,4‑dione (note that excess NaBH₄ reduces both carbonyls).  
+
+**Step 2 – Determine the stereochemical ou",
+q127,B,A,0,{'A': 3},-0.0,"**How to determine the product formed on heating 5‑butyl‑nona‑2,6‑diene**
+
+1. **Draw the substrate and number the carbon chain** – sketch the 9‑carbon backbone, place the two double bonds at C‑2–C‑3 and C‑6–C‑7, and attach the butyl group to C‑5.  
+
+2. **Identify the thermally allowed pericyclic rea",
+q128,C,C,1,{'C': 3},-0.0,"1. **Map the carbon skeleton:** Starting from the known product of the phosphorous‑ylide reaction (1,2‑dimethyl‑4‑(propan‑2‑ylidene)cyclopentane), draw its ring size and substituent pattern; this reveals the size of the original ring in compound A.  
+
+2. **Track functional‑group changes:** For each ",
+q129,D,A,0,"{'A': 2, 'D': 1}",0.6365,"**Step 1 – Sketch the structures.**  
+Draw the dicarboxylic acid, its anhydride (single ¹H signal ≈ 7 ppm, two ¹³C signals ≈ 137 & 165 ppm), and the Diels‑Alder adducts formed with 1,2,3,4‑tetramethyl‑1,3‑cyclopentadiene; label every distinct proton (especially the singlets and the doublet).  
+
+**St",
+q130,D,B,0,"{'D': 1, 'B': 2}",0.6365,"1. Write the skeletal formulas of the two target diketones and note the carbon‑framework (ring vs straight chain) and the positions of the carbonyl groups.  
+2. List the functional groups that NaNO₂/HCl/H₂O converts (e.g., α‑hydroxy‑ketones or secondary alcohols → 1,2‑diketones) and mark which atoms",
+q131,C,B,0,"{'B': 2, 'D': 1}",0.6365,"1. Identify the element in Substance X that carries the heavier isotope (e.g., deuterium ²H or ¹⁵N) and list all elements present in X, noting their isotopic compositions.  
+2. Determine the atomic masses of the lightest and heaviest isotopes among those elements (using the periodic table or isotope",
+q132,B,A,0,"{'A': 2, 'D': 1}",0.6365,"1. Draw the exact structure of 1‑bromobenzene‑2‑d, marking the bromine at C‑1 and the deuterium at C‑2 on the aromatic ring.  
+2. List the two possible reaction pathways of NaNH₂ in liquid NH₃ (nucleophilic substitution (S_N2) and elimination (E2) of H/D) and note which atoms can be removed or repla",
+q133,A,C,0,{'C': 3},-0.0,"1. Draw the given reactants (A and the ester) and label the two adjacent –OH groups to visualize the pinacol framework.  
+2. Apply the classic pinacol‑pinacolone mechanism: protonate one –OH, eliminate water, perform a 1,2‑hydride shift, and place the carbonyl on the carbon that lost the hydride.  
+",
+q134,B,B,1,"{'B': 1, 'A': 1, 'C': 1}",1.0986,"1. Draw the carbon skeleton and label every carbon bearing a substituent (Cl, Et, Me, OH) to locate potential chiral centers.  
+2. Count all sp³ carbons attached to four different groups → each gives a factor of 2 for R/S configuration.  
+3. Identify each C=C double bond that has two different subst",
+q135,C,D,0,{'D': 3},-0.0,"1. Draw the structure of 5‑fluorocyclopenta‑1,3‑diene and label the diene termini and the fluorine substituent to see which face is more hindered.  
+
+2. Recognize that the reaction with maleic anhydride proceeds via a concerted Diels–Alder cycloaddition; sketch the end‑o‑product (endo rule) and note",
+q136,B,B,1,{'B': 3},-0.0,"**Step 1 – Decode the ¹H‑NMR:**  
+Assign each signal to a proton type (aldehyde ≈ 9–10 ppm, aromatic ≈ 6.5–7.5 ppm, phenolic ≈ 6.2 ppm, benzylic ≈ 3.5–4.0 ppm) and count integrals to establish how many of each are present in the starting C₈H₉NO molecule.  
+
+**Step 2 – Infer the functional group that",
+q137,A,A,1,"{'A': 2, 'D': 1}",0.6365,"**Strategy for solving the Michael‑addition matching problem**
+
+1. **Draw the two Michael partners for each reaction** – sketch the α,β‑unsaturated carbonyl (or nitrile) and the nucleophilic enolate (generated from the listed base/solvent).  
+
+2. **Identify the site of attack** – the nucleophile alw",
+q138,C,C,1,{'C': 3},-0.0,"**Step 1 – Determine the elemental composition from the mass spectrum:**  
+Use the exact mass of the molecular ion (m/z = 156) and the isotopic pattern (M+2 peak at 32 % of M) to infer the presence of one chlorine atom (Cl ≈ 3:1 M:M+2 ratio).
+
+**Step 2 – Calculate the degree of unsaturation:**  
+App",
+q139,D,D,1,{'D': 3},-0.0,"**Step 1 – Predict the stereochemical outcome of each epoxidation**  
+Draw (E)- and (Z)-oct‑4‑ene, perform a concerted peracid oxidation, and note that each alkene gives a single epoxide stereoisomer (retention of the double‑bond geometry). Record the absolute configuration of the newly formed stere",
+q140,B,B,1,{'B': 3},-0.0,"**Step 1 – Classify each substituent as ortho/para‑directing (electron‑donating) or meta‑directing (electron‑withdrawing).**  
+Write the substituent’s resonance/inductive effect (e.g., –CH₃, –C₂H₅, –OCOC₂H₅, –Cl are o/p‑directors; –NO₂, –COOH are meta‑directors).
+
+**Step 2 – Rank the o/p‑directing g",
+q141,C,C,1,{'C': 3},-0.0,"**Step 1 – Write the molecular formula of the starting acid.**  
+Count C, H, O (no N or halogen) from 2‑formyl‑5‑vinyl‑cyclohex‑3‑enecarboxylic acid and note the number of double‑bond equivalents (DBE) it contains (alkene, vinyl, aldehyde C=O, carboxylic‑acid C=O).
+
+**Step 2 – Translate each functio",
+q142,A,A,1,{'A': 3},-0.0,"**Step 1 – Map the target substitution pattern.**  
+Draw 2‑(tert‑butyl)‑1‑ethoxy‑3‑nitrobenzene and label each position (‑t‑Bu ortho to the ethoxy, nitro meta to ethoxy). Identify which groups are ortho/para directors (tert‑butyl, ethoxy) and which is a strong deactivator (‑NO₂).
+
+**Step 2 – Decide ",
+q143,B,C,0,{'C': 3},-0.0,"**Step 1 – Sketch the starting bicyclic framework.**  
+Draw (1S,4R)-2‑vinyl‑2‑azabicyclo[2.2.1]hept‑5‑ene, marking the bridgehead nitrogen (position 2), the vinyl substituent on the same carbon, and the C=C bond at C‑5‑C‑6 that will serve as the “allylic” termini of the Cope rearrangement.
+
+**Step 2",
+q144,D,D,1,{'D': 3},-0.0,"**Step 1 – List the structural/charge features that control nucleophilicity in water**  
+Write each species as a charged or neutral nucleophile, note if the donor atom is O, S or C, and whether the anion is resonance‑stabilized (e.g., propionate, cyclohexanolate).
+
+**Step 2 – Apply the aqueous‑solve",
+q145,A,A,1,{'A': 3},-0.0,"1. **Draw the starting molecule and label each functional group** – sketch the cyclohexanone ring with the hydroxymethyl substituent at C‑3 and the allylic (prop‑1‑en‑2‑yl) group at C‑5; mark the carbonyl carbon (C‑1).  
+
+2. **Map each reagent to the functional group it modifies** – NaH deprotonates",
+q146,C,C,1,"{'C': 2, 'B': 1}",0.6365,"**Step 1 – Determine the functional groups of X from the IR:**  
+Look for the broad 3400‑2500 cm⁻¹ band (O–H of a carboxylic acid), the sharp 1720 cm⁻¹ band (C=O of a carboxylic acid), and the aromatic C=C bands (≈1610 & 1450 cm⁻¹).  
+
+**Step 2 – Assign the ¹H NMR signals to the substituents on the ",
+q147,D,D,1,{'D': 3},-0.0,"**Step 1 – Write the energy‑uncertainty (natural line‑width) formula**  
+\[
+\Delta E \;\approx\; \frac{\hbar}{\tau}
+\]
+where \(\tau\) is the lifetime of the state.
+
+**Step 2 – Compute the line‑width for each state**  
+Use \(\hbar = 6.58\times10^{-16}\ {\rm eV·s}\).  
+\[
+\Delta E_1 = \frac{6.58\times",
+q148,B,B,1,{'B': 3},-0.0,"1. Write the transit‑probability expression \(P_{\rm tr}\approx\frac{R_{\star}}{a}\) (planet radius ≪ star radius) and note that the two stars have the same radius \(R_{\star}\).  
+
+2. Use Kepler’s third law \(a^{3}=G\,M_{\star}P^{2}/4\pi^{2}\) to express the semi‑major axis \(a\) in terms of the or",
+q149,A,B,0,{'B': 3},-0.0,"**Step 1 – Get the Sun’s Fe and Mg number densities.**  
+Use the given solar logarithmic abundances:  
+\( \log_{10}(n_{\rm Fe}/n_{\rm H})_{\odot}=7.5-12=-4.5\) → \(n_{\rm Fe,\odot}=10^{-4.5}\).  
+\( \log_{10}(n_{\rm Mg}/n_{\rm H})_{\odot}=7-12=-5.0\) → \(n_{\rm Mg,\odot}=10^{-5.0}\).
+
+**Step 2 – Con",
+q150,D,D,1,{'D': 3},-0.0,"**How to decide which statement is correct**
+
+1. **Write the operator explicitly** – substitute \(c=h/4\pi\) into \(A_{y}=c\,S\) to get  
+   \[
+   A_{y}= \frac{h}{4\pi}\begin{pmatrix}0&-i\\ i&0\end{pmatrix}.
+   \]
+
+2. **Find the eigenvalues of the matrix** – solve \(\det(S-\lambda I)=0\); the Pauli‑",
+q151,C,C,1,{'C': 3},-0.0,"**Step 1 – Convert the period ratio to a distance ratio**  
+Use Kepler’s third law for circular orbits around the same star: \(a \propto P^{2/3}\). Compute \(a_4/a_2 = (P_4/P_2)^{2/3}\) with the given period numbers (3.5 / 2).
+
+**Step 2 – Relate distance to equilibrium temperature**  
+For bodies wit",
+q152,A,A,1,{'A': 3},-0.0,"**Step 1 – Translate the given information into the decay‑rate λ.**  
+Use the exponential‑decay relation \(P(T\le t)=1-e^{-\lambda t}\). Set \(t=100\) min and \(P=0.32\) to solve  
+\[
+e^{-\lambda\cdot100}=1-0.32=0.68\quad\Rightarrow\quad \lambda=-\frac{\ln 0.68}{100}.
+\]
+
+**Step 2 – Write the condit",
+q153,B,B,1,{'B': 3},-0.0,"**Step 1:** Identify the algorithmic bottleneck – the matrix‑exponential is approximated by a *fractional* rational function that must be evaluated many times.  
+
+**Step 2:** Recall that converting a rational (fractional) approximation into a sum of *linear partial fractions* yields a set of indepen",
+q154,A,A,1,{'A': 3},-0.0,"**Step 1 – Convert the angular size to a linear radius**  
+Turn θ = 10⁻¹⁷ deg into radians (multiply by π/180) and use the small‑angle relation R ≈ d · θ, converting the distance d = 10¹⁰ pc to metres (1 pc ≈ 3.1 × 10¹⁶ m).
+
+**Step 2 – Infer the black‑hole mass from its Schwarzschild radius**  
+Iden",
+q155,C,C,1,{'C': 3},-0.0,"**Step 1 – Convert the measured wavelength shifts to radial‑velocity amplitudes.**  
+Use Δλ/λ = v/c (with the same λ for both stars) so the velocity amplitude is proportional to the shift: \(v_1∝5\) mÅ, \(v_2∝7\) mÅ.
+
+**Step 2 – Write the RV‑amplitude formula for a circular, edge‑on orbit and simpli",
+q156,C,C,1,{'C': 3},-0.0,"**Step 1:** Write the four‑momenta of the incoming electron and positron in the lab frame using \(p^\mu=(\gamma m c,\;\gamma m v,0,0)\); compute \(v\) from each Lorentz factor \(\gamma\) ( \(v=c\sqrt{1-1/\gamma^{2}}\) ).
+
+**Step 2:** Apply conservation of total four‑momentum: the sum of the two part",
+q157,C,C,1,{'C': 3},-0.0,"**Step 1:** Write the relation between parallax π (in arcseconds) and distance d (in parsecs): d = 1/π.  
+
+**Step 2:** Express the volume of a thin spherical shell at distance d with thickness dd: dV = 4π d² dd.  
+
+**Step 3:** Convert the shell thickness dd to a corresponding interval in parallax dπ",
+q158,A,A,1,"{'A': 2, 'B': 1}",0.6365,"**Step 1 – Define the observable window:** Write down the wavelength limits of ground‑based optical telescopes (≈ 400 nm – 700 nm, i.e., 4000 Å – 7000 Å).  
+
+**Step 2 – Relate rest‑frame and observed wavelength:** Use the redshift formula λ_obs = (1 + z) λ_rest, with λ_rest = 1216 Å for Lyman‑α.  
+
+",
+q159,C,C,1,{'C': 3},-0.0,"1. Write the Boltzmann relation for the ratio of populations in the two levels, \(n_2/n_1 = \exp[-\Delta E/(k_{\!B}T)]\), and express the observed factor of 2 as a ratio of the two stars’ level populations.  
+
+2. Set up the equation \(\displaystyle \frac{n_{2,1}}{n_{2,2}} = \frac{\exp[-\Delta E/(k_{",
+q160,B,B,1,{'B': 3},-0.0,"1. **Define the fragment masses:**  
+   Let the lighter fragment have rest‑mass \(m\); then the heavier one is \(2m\). Use the condition \(m+2m=0.99\,M\) to express \(m\) and \(2m\) in terms of the initial rest mass \(M\) (with \(M c^{2}=300\;\text{GeV}\)).  
+
+2. **Find the released energy (Q‑value)",
+q161,D,D,1,"{'D': 2, 'B': 1}",0.6365,"**Step 1 – List the given ratios and what they imply**  
+Write down \(R_1 = 1.5\,R_2\) and note that the peak‑wavelengths are observed to be equal, so after correcting for the Doppler shift the intrinsic peak wavelengths (and thus the temperatures) are the same.
+
+**Step 2 – Use Wien’s law to confirm",
+q162,D,D,1,{'D': 3},-0.0,"1. Identify the charge magnitude \(q = 2e = 2(1.602\times10^{-19}\,\text{C})\) and the radius \(r = 2\ \text{m}\).  
+
+2. Write the electrostatic potential energy for each pair of charges using \(U_{ij}=k\,\dfrac{q_i q_j}{r_{ij}}\) with \(k = 8.988\times10^{9}\ \text{N·m}^2\!/\text{C}^2\).  
+
+3. Coun",
+q163,C,C,1,{'C': 3},-0.0,"**Step 1 – Gather the lattice data**  
+Take the inter‑atomic (lattice‑parameter) length as the rhombohedral edge \(a = 10\;\text{Å}\) and note that all three inter‑axial angles are equal: \(\alpha=\beta=\gamma =30^{\circ}\). Compute \(\cos\alpha = \cos30^{\circ}= \sqrt3/2\) and \(\sin\alpha = \sin30",
+q164,B,B,1,{'B': 3},-0.0,"**Step 1:** List all \(2^3=8\) possible spin configurations \((S_1,S_2,S_3)\) with each \(S_i=\pm1\).  
+
+**Step 2:** For each configuration compute the interaction sum \(S_1S_2+S_1S_3+S_2S_3\) and then the energy \(E=-J(\text{sum})\).  
+
+**Step 3:** Group configurations that give the same energy; co",
+q165,B,B,1,{'B': 3},-0.0,"**Step 1 – Write the energy balance.**  
+At any position \(x\) the total relativistic energy is  
+\[
+E = \gamma(x)\,m c^{2}+U(x),\qquad U(x)=\tfrac12 kx^{2}.
+\]  
+
+**Step 2 – Apply the boundary conditions.**  
+At the turning point \(x=A\) the kinetic term vanishes (\(\gamma=1\)), so  
+\[
+E = m c^{2}",
+q166,C,C,1,{'C': 3},-0.0,"**Step 1.** Write the normalized state vector in column form using the given coefficients:  
+\[
+|\psi\rangle=\begin{pmatrix}0.5\\ \sqrt{3}/2\end{pmatrix},
+\qquad 
+\langle\psi|=\begin{pmatrix}0.5&\sqrt{3}/2\end{pmatrix}.
+\]
+
+**Step 2.** List the Pauli matrices that appear in the operator:  
+\[
+\sigma",
+q167,D,D,1,{'D': 3},-0.0,"**Step 1 – Build the operator along the chosen direction**  
+Write the unit vector in the x‑z plane as \(\vec n=(\sin\theta,0,\cos\theta)\) and form  
+\(\displaystyle P_{\vec n}= \vec n\!\cdot\!\vec P
+= \sin\theta\,P_x+\cos\theta\,P_z\)  
+using the given Pauli‑matrix representations for \(P_x\) and ",
+q168,D,D,1,{'D': 3},-0.0,"1. **Convert the potential to Cartesian form** – use \(r^{2}=x^{2}+y^{2}\) and \(\cos\theta = x/r\) to rewrite  
+   \(V(r,\theta)=\tfrac12k(x^{2}+y^{2})+\tfrac32k\,x^{2}=2k\,x^{2}+\tfrac12k\,y^{2}\).
+
+2. **Identify the oscillator frequencies** – match each term to \(\tfrac12 m\omega_{i}^{2}q_{i}^{2}",
+q169,D,D,1,{'D': 3},-0.0,"**Step 1:** List each of the four statements and note what physical condition it describes (interaction with a single nucleon, absence of nuclear medium effects, non‑relativistic internal structure, neglect of binding forces).  
+
+**Step 2:** Recall the definition of the impulse (or “single‑particle”",
+q170,D,D,1,{'D': 3},-0.0,"**Step 1 – Write the normalization condition.**  
+Set the integral of the probability density over the allowed region to 1: \(\displaystyle\int_{1}^{3}|\psi(x)|^{2}\,dx = 1\).
+
+**Step 2 – Compute \(|\psi(x)|^{2}\).**  
+For \(\psi(x)=\frac{a}{\sqrt{1+x}}-\frac{i}{2}\), the modulus squared is  
+\(|\ps",
+q171,A,A,1,{'A': 3},-0.0,"1. Write the single‑particle energy formula \(E_n = n^{2}E\) with \(E=\pi^{2}\hbar^{2}/2mL^{2}\) and list the first few levels \(n=1,2,3,\dots\).  
+2. Fill these levels with four spin‑½ fermions, allowing two particles per \(n\) (one spin‑up, one spin‑down) and respecting the Pauli exclusion princip",
+q172,A,A,1,{'A': 3},-0.0,"**Strategy**
+
+1. **List all allowed intermediate states** – Apply the electric‑dipole (E1) selection rules Δℓ = ±1, Δm = 0, ±1 to the initial |3,0,0⟩ and final |1,0,0⟩ to enumerate the possible |2,ℓ,m⟩ intermediates.  
+
+2. **Write the two‑step amplitude** – For each candidate route, express the tota",
+q173,C,C,1,"{'C': 2, 'D': 1}",0.6365,"**Step 1 – Write the forward‑direction partial‑wave expression**  
+For elastic scattering the amplitude in the incident‑beam direction (θ = 0) is  
+
+\[
+f(0)=\frac{1}{2ik}\sum_{l=0}^{\infty}(2l+1)\bigl(e^{2i\delta_l}-1\bigr)P_l(\cos0)
+      =\frac{1}{2ik}\sum_{l}(2l+1)\bigl(e^{2i\delta_l}-1\bigr),
+\]",
+q174,A,A,1,{'A': 3},-0.0,"1. **Compute the reduced mass μ** of the diatomic pair:  
+   \(\displaystyle \mu=\frac{M_X M_Y}{M_X+M_Y}\) (convert amu to kg: 1 amu = \(1.6605\times10^{-27}\) kg).
+
+2. **Determine the lowest‑energy transition** from the ground state \((v=0,J=0)\) to the next allowed state.  
+   For a non‑rigid roto",
+q175,A,A,1,{'A': 3},-0.0,"**Step 1.** Write the coupled state \(|l_1,l_2;l,m\rangle = |1,1;2,-1\rangle\) as a linear combination of the uncoupled basis \(|l_1,m_1\rangle|l_2,m_2\rangle\) using the appropriate Clebsch‑Gordan coefficients.  
+
+**Step 2.** List all \((m_1,m_2)\) pairs that satisfy \(m_1+m_2=m=-1\) for \(l_1=l_2=",
+q176,B,B,1,{'B': 3},-0.0,"**Strategy to find the oscillation frequency of ⟨μz⟩**
+
+1. **Write the post‑switch Hamiltonian.**  
+   With the field now along +Y, the spin Hamiltonian is \(H = -\boldsymbol\mu\!\cdot\!\mathbf B = -\gamma B\,S_{y}\). (Use \(\mu = \gamma S\).)
+
+2. **Express the initial state in the eigenbasis of \(S",
+q177,A,A,1,{'A': 3},-0.0,"**Strategy to compare the paramagnetic coupling ⟨H⟩ with the transition energy ΔE**
+
+1. **Convert the transition wavelength to energy** – use  
+   \[
+   \Delta E = \frac{hc}{\lambda}
+   \]  
+   with \(h=6.626\times10^{-34}\,\text{J·s}\), \(c=3.00\times10^{8}\,\text{m/s}\), and \(\lambda=0.4861\;\mu\",
+q178,B,B,1,{'B': 3},-0.0,"**Step 1 – Write down the quantum numbers of the initial state.**  
+For the bound NN pair in \(1S_{0}\): \(S_i=0,\;L_i=0,\;J_i=0\); parity \(P_i=(-1)^{L_i}=+1\); isospin \(T_i=1\) (the deuteron‑like singlet).  
+
+**Step 2 – For each candidate decay, determine the NN final‑state quantum numbers.**  
+R",
+q179,A,A,1,{'A': 3},-0.0,"**Step 1:** Normalize the given state  
+\[
+|\alpha\rangle = N\big[(1+i)\,|{\uparrow}\rangle+(2-i)\,|{\downarrow}\rangle\big],
+\]  
+by computing \(N=1/\sqrt{|1+i|^{2}+|2-i|^{2}}\).
+
+**Step 2:** Diagonalize the operator \(A\).  
+Write its matrix in the \(\{|{\uparrow}\rangle,|{\downarrow}\rangle\}\) b",
+q180,A,A,1,{'A': 3},-0.0,"**Step 1 – Identify the quantum numbers that give the third excited level.**  
+Write the 3‑D isotropic harmonic‑oscillator energy formula \(E_{n}= \hbar\omega\,(2n_{r}+l+\tfrac32)\) (or \(E_{N}= \hbar\omega\,(N+\tfrac32)\) with \(N=n_{x}+n_{y}+n_{z}\)). Set the total excitation number \(N\) equal to",
+q181,D,D,1,{'D': 3},-0.0,"**Strategy to locate the Bloch‑vector \( \mathbf r\) of the given state**
+
+1. **Write the matrix in the computational basis.**  
+   \(\displaystyle \rho=\frac12(|0\rangle\langle0|+|1\rangle\langle1|)=\frac12\begin{pmatrix}1&0\\0&1\end{pmatrix}\).
+
+2. **Express \(\rho\) in the Pauli‑operator expansio",
+q182,C,C,1,{'C': 3},-0.0,"**Step 1:** Write the state vector \(|\psi(t)\rangle =(-1,\,2,\,1)^T\) and normalize it (divide by its norm).  
+
+**Step 2:** Find the eigenvector of the operator \(P\) that corresponds to the eigenvalue 0 (solve \((P-0I)\mathbf{v}=0\)).  
+
+**Step 3:** Project the normalized state onto that eigenvect",
+q183,A,A,1,{'A': 3},-0.0,"**Strategy to obtain the uncertainty \(\Delta P_{z}\):**
+
+1. **Compute the expectation value \(\langle P_{z}\rangle\).**  
+   Multiply the row‑vector \(\psi^{\dagger}\) (the conjugate transpose of the given state \(\psi =(-\tfrac12,\; \tfrac{1}{\sqrt2},\; -\tfrac12)^{T}\)) by the matrix \(P_{z}\) an",
+q184,B,B,1,"{'B': 1, 'D': 1, 'A': 1}",1.0986,"**Strategy to evaluate the non‑Gaussianity (relative‑entropy measure) for the cat state with \(\phi=-\pi/4\) and \(\alpha=0.5\):**
+
+1. **Build the normalized state and its density matrix**  
+   - Compute the normalisation factor  
+     \[
+     N=\sqrt{1+\sin(2\phi)\,e^{-2\alpha^{2}}}\;,
+     \]  
+  ",
+q185,B,B,1,{'B': 3},-0.0,"1. **List the final‑state particles and count degrees of freedom.**  
+   Write the original decay (2 B + 2 E + 2 V) and the variant (2 B + 2 E + M) and note the number of massive versus massless particles in each case.
+
+2. **Write the energy‑conservation equation for each decay.**  
+   Set the total",
+q186,A,A,1,{'A': 3},-0.0,"1. **Normalize the spinor** – compute the norm of \(|\psi\rangle=(3i,\,4)^T\) and divide by it so that \(\langle\psi|\psi\rangle=1\).  
+
+2. **Write the operator** – use \(S_y=\frac{\hbar}{2}\sigma_y\) with \(\sigma_y=\begin{pmatrix}0&-i\\ i&0\end{pmatrix}\).  
+
+3. **Evaluate the matrix element** – c",
+q187,A,A,1,{'A': 3},-0.0,"**Strategy to estimate the minimum energy‑uncertainty ΔE**
+
+1. **Write down the Heisenberg relation** – use the position‑momentum form  
+   \(\displaystyle \Delta x\,\Delta p \;\ge\; \frac{\hbar}{2}\) and solve for \(\Delta p\).
+
+2. **Insert the given Δx (convert to metres)** – \(\Delta x =0.1\;\tex",
+q188,C,C,1,{'C': 3},-0.0,"**Step 1 – Find the eigen‑state of P with eigenvalue 0**  
+Write the matrix for P, solve \(P\mathbf{v}=0\mathbf{v}\) for a non‑zero vector \(\mathbf{v}\), and then normalize \(\mathbf{v}\) (call it \(|p_0\rangle\)).  
+
+**Step 2 – Compute the probability of obtaining 0 for P**  
+Take the inner produc",
+q189,B,B,1,"{'B': 2, 'D': 1}",0.6365,"**Step 1.** Verify whether each matrix is unitary ( U†U = I ) – compute the conjugate transpose of W and X and multiply by the original; if both are unitary they can be evolution operators.  
+
+**Step 2.** Test hermiticity of Z and X – check if each equals its own conjugate transpose; hermitian matri",
+q190,A,A,1,{'A': 3},-0.0,"**Step 1 – Write the operator in matrix form**  
+Insert the components of the unit vector \(\vec n=(n_x,n_y,n_z)\) into \(\sigma\!\cdot\!\vec n = n_x\sigma_x+n_y\sigma_y+n_z\sigma_z\) and substitute the explicit \(2\times2\) Pauli matrices.
+
+**Step 2 – Use the Pauli‑matrix identity**  
+Recall that \",
+q191,D,D,1,{'D': 3},-0.0,"**Step 1.** Write the light’s speed in the glass’s rest frame: \(u' = 1/n\) (since \(c=1\)).  
+
+**Step 2.** Identify the glass’s velocity relative to the lab: \(v\) (positive toward the observer).  
+
+**Step 3.** Apply the relativistic velocity‑addition formula for colinear motion:  
+\[
+u = \frac{u' ",
+q192,A,A,1,{'A': 3},-0.0,"1. Find the Earth‑LMC separation in light‑years (≈ 1.63 × 10⁵ ly) and convert it to meters if you prefer SI units.  
+2. Calculate the travel time measured in the Earth frame: \(t = \frac{d}{v}\) with \(v = 0.99999987c\).  
+3. Determine the Lorentz factor \(\gamma = 1/\sqrt{1-\beta^{2}}\) where \(\be",
+q193,D,D,1,{'D': 3},-0.0,"1. Identify the two speeds (0.6 c and 0.5 c) and the masses (2 m and 3 m) and note that you need the relative speed of one astronaut as seen from the other’s rest frame.  
+
+2. Apply the relativistic velocity‑addition formula  
+\[
+v_{\text{rel}}=\frac{v_1-v_2}{1-\frac{v_1 v_2}{c^{2}}}
+\]  
+(using the",
+q194,C,C,1,{'C': 3},-0.0,"1. **Convert the given speed to meters per second** (60 000 km / s = 6.0 × 10⁷ m / s) and express it as a fraction of the speed of light \(v/c\).  
+
+2. **Compute the Lorentz factor** \(\gamma = 1/\sqrt{1-(v/c)^2}\) using the fraction from step 1.  
+
+3. **Find the elapsed time in the Galaxy frame** b",
+q195,D,D,1,{'D': 3},-0.0,"**Step 1 – Write the survival probability.**  
+For a particle with proper lifetime τ, the probability to travel a distance R without decaying is  
+\(P = \exp\!\big[-R/(γβcτ)\big]\).  (Take β≈1 for ultra‑relativistic particles.)
+
+**Step 2 – Use the given reference point to find the decay constant.** ",
+q196,D,A,0,{'A': 3},-0.0,"**Step 1 – List the quantities you need:**  
+Write down the gas number density *n* (from the measured pressure, volume and temperature) and the two relevant collision cross‑sections: σ\_{gg} for gas‑gas collisions and σ\_{eg} for electron‑gas collisions.
+
+**Step 2 – Write the two mean‑free‑path form",
+q197,C,C,1,{'C': 3},-0.0,"1. **Identify the domain:** Set the integration region to the disk \(x^{2}+y^{2}\le r^{2}=4\) (the metric is defined only where \(4-x^{2}-y^{2}>0\)).  
+2. **Write the area element:** From \(ds^{2}=g_{ij}dx^{i}dx^{j}\) compute \(\sqrt{\det g}= \dfrac{32}{4-x^{2}-y^{2}}\) and form \(dA=\sqrt{\det g}\,",
+
+Accuracy: 80.30%
